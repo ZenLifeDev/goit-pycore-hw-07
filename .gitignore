@@ -1,0 +1,12 @@
+.local/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.db
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
